@@ -1,0 +1,36 @@
+DashCast
+========
+
+Copyright (C) 2026 the DashCast author.
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General
+Public License as published by the Free Software Foundation, version 3. See the LICENSE file for the full text.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied
+warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Derived code
+------------
+
+The dash protocol (packet format, commands and captured packet templates, the login handshake, the start-up sequence
+and timings, and the H.264/RTP rules) is ported to Swift from:
+
+  REau — https://github.com/murkiriel/reau
+  Copyright (C) 2026 the REau author. GNU Affero General Public License v3.0.
+  Files: dash/protocol/K1GPacket.kt, dash/protocol/DashCommands.kt, dash/DashAuth.kt, dash/DashSocket.kt,
+  dash/DashSession.kt, dash/video/NalProcessor.kt, dash/video/RtpPacketizer.kt, dash/DashConfig.kt
+
+which in turn credits better-dash (Apache License 2.0) for parts of the protocol. The joystick codes, the pin that keeps the joystick working on the
+map, and the music card are also facts from REau.
+
+Data services
+-------------
+
+Weather: Open-Meteo.com (CC BY 4.0). Speed limits and cameras: OpenStreetMap contributors (ODbL), through the Overpass API.
+
+Trademarks
+----------
+
+Spotify's SDK and icon are not included. The code can use them if you add them for your own use; the SDK is closed source, so do
+not pass on an app with it inside without checking that the AGPL allows it. Spotify is a trademark of Spotify AB.
+Royal Enfield and Tripper are trademarks of their owners. DashCast is not made, approved or supported by them.
